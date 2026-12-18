@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://ducklove.github.io/nps-tracker/</id>
   <title>국민연금 국내주식 포트폴리오 NAV</title>
-  <updated>2026-12-17T16:00:00+09:00</updated>
+  <updated>2026-12-18T16:00:00+09:00</updated>
   <link href="https://ducklove.github.io/nps-tracker/" rel="alternate"/>
   <link href="https://ducklove.github.io/nps-tracker/feed.xml" rel="self"/>
   <author><name>nps-tracker</name></author>
+  <entry>
+    <id>https://ducklove.github.io/nps-tracker/#nav-2026-12-18</id>
+    <title>NAV 1111.51 (+0.08%) — 2026-12-18</title>
+    <updated>2026-12-18T16:00:00+09:00</updated>
+    <link href="https://ducklove.github.io/nps-tracker/"/>
+    <summary>국민연금 국내주식 평가총액 206.937조 원</summary>
+  </entry>
   <entry>
     <id>https://ducklove.github.io/nps-tracker/#nav-2026-12-17</id>
     <title>NAV 1110.60 (+1.74%) — 2026-12-17</title>
@@ -134,16 +141,9 @@
   </entry>
   <entry>
     <id>https://ducklove.github.io/nps-tracker/#nav-2026-11-23</id>
-    <title>NAV 1008.87 (-3.48%) — 2026-11-23</title>
+    <title>NAV 1008.87 — 2026-11-23</title>
     <updated>2026-11-23T16:00:00+09:00</updated>
     <link href="https://ducklove.github.io/nps-tracker/"/>
     <summary>국민연금 국내주식 평가총액 187.828조 원</summary>
-  </entry>
-  <entry>
-    <id>https://ducklove.github.io/nps-tracker/#nav-2026-11-20</id>
-    <title>NAV 1045.28 — 2026-11-20</title>
-    <updated>2026-11-20T16:00:00+09:00</updated>
-    <link href="https://ducklove.github.io/nps-tracker/"/>
-    <summary>국민연금 국내주식 평가총액 194.606조 원</summary>
   </entry>
 </feed>
